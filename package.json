@@ -1,0 +1,25 @@
+{
+  "name": "my-dapp",
+  "version": "0.1.0",
+  "description": "A Web3 application - composed with [N]skills",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "build:delegate": "cd contracts/batchexecutor && forge build",
+    "test:delegate": "cd contracts/batchexecutor && forge test",
+    "deploy:delegate": "cd contracts/batchexecutor && forge script script/Deploy.s.sol --broadcast"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "license": "MIT",
+  "keywords": [
+    "web3",
+    "dapp"
+  ]
+}
